@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morocco Trip — May 15–29, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: #f4f3ef;
+    color: #1a1a18;
+    padding: 2rem;
+  }
+
+  .page { max-width: 1100px; margin: 0 auto; }
+
+  .trip-header { margin-bottom: 1.5rem; }
+  .trip-title { font-size: 22px; font-weight: 500; color: #1a1a18; margin-bottom: 4px; }
+  .trip-meta { font-size: 13px; color: #7a7a74; }
+
+  .hdrs { display: grid; grid-template-columns: repeat(7,1fr); gap: 4px; margin-bottom: 6px; }
+  .hdr { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .07em; color: #9a9a94; text-align: center; padding: 3px 0; }
+
+  .week { margin-bottom: 14px; }
+
+  .slrow { display: grid; grid-template-columns: repeat(7,1fr); gap: 4px; margin-bottom: 4px; min-height: 26px; }
+  .sl { font-size: 10px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 8px; }
+  .sl-mrk { background: #FAEEDA; color: #854F0B; }
+  .sl-road { background: #E1F5EE; color: #085041; }
+  .sl-fes  { background: #E6F1FB; color: #0C447C; }
+
+  .drow { display: grid; grid-template-columns: repeat(7,1fr); gap: 4px; }
+
+  .dc { background: #ffffff; border: 0.5px solid rgba(0,0,0,0.14); border-radius: 10px; padding: 10px 10px; min-height: 172px; }
+  .dc.mrk    { background: #FAEEDA; border-color: #EF9F27; }
+  .dc.road   { background: #E1F5EE; border-color: #5DCAA5; }
+  .dc.desert { background: #FCEBEB; border-color: #F09595; }
+  .dc.fes    { background: #E6F1FB; border-color: #85B7EB; }
+  .dc.off    { background: #e8e7e3; border: none; opacity: .28; min-height: 172px; border-radius: 10px; }
+
+  .dhead { display: flex; align-items: baseline; gap: 5px; margin-bottom: 6px; }
+  .dn { font-size: 20px; font-weight: 500; color: #1a1a18; line-height: 1; }
+  .dw { font-size: 10px; color: #a0a09a; text-transform: uppercase; letter-spacing: .05em; }
+
+  .dloc { font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+  .mrk    .dloc { color: #854F0B; }
+  .road   .dloc { color: #085041; }
+  .desert .dloc { color: #791F1F; }
+  .fes    .dloc { color: #0C447C; }
+
+  .divider { border: none; border-top: 0.5px solid rgba(0,0,0,0.12); margin: 5px 0; }
+
+  .accom { font-size: 10.5px; color: #1a1a18; line-height: 1.55; margin-bottom: 1px; font-weight: 500; }
+  .dline { font-size: 10.5px; color: #5a5a56; line-height: 1.55; margin-bottom: 1px; }
+  .dline.dim { font-style: italic; color: #9a9a94; }
+
+  .maplink { font-size: 9px; color: #185FA5; text-decoration: none; display: inline-block; margin-top: 2px; }
+  .maplink:hover { text-decoration: underline; }
+
+  .info-box { background: #f0efeb; border: 0.5px solid rgba(0,0,0,0.12); border-radius: 10px; padding: 12px 16px; margin-top: 1.5rem; }
+  .info-title { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: #7a7a74; margin-bottom: 10px; }
+  .info-item { font-size: 11px; color: #5a5a56; padding: 5px 0; display: flex; gap: 12px; border-bottom: 0.5px solid rgba(0,0,0,0.08); }
+  .info-item:last-child { border-bottom: none; }
+  .info-label { font-weight: 500; color: #1a1a18; min-width: 160px; flex-shrink: 0; }
+
+  @media print {
+    body { padding: 1rem; background: white; }
+    .page { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="trip-header">
+    <h1 class="trip-title">Morocco — May 15–29, 2026</h1>
+    <p class="trip-meta">Katy · Nikolay · Michael · Jenny &nbsp;·&nbsp; Marrakesh · Aït Benhaddou · Tinerhir · Merzouga · Azrou · Meknes · Fes</p>
+  </div>
+
+  <div class="hdrs">
+    <div class="hdr">Monday</div><div class="hdr">Tuesday</div><div class="hdr">Wednesday</div>
+    <div class="hdr">Thursday</div><div class="hdr">Friday</div><div class="hdr">Saturday</div><div class="hdr">Sunday</div>
+  </div>
+
+  <!-- WEEK 1 -->
+  <div class="week">
+    <div class="slrow">
+      <div style="grid-column:1/5"></div>
+      <div style="grid-column:5/8" class="sl sl-mrk">Marrakesh — 5 nights</div>
+    </div>
+    <div class="drow">
+      <div class="dc off"></div><div class="dc off"></div><div class="dc off"></div><div class="dc off"></div>
+      <!-- Fri 15 -->
+      <div class="dc mrk">
+        <div class="dhead"><span class="dn">15</span><span class="dw">Fri</span></div>
+        <div class="dloc">Marrakesh</div>
+        <hr class="divider">
+        <div class="accom">Riad Bouchra</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/e7QbXBKjyPtc5HPc6" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">✈ Arrival day</div>
+      </div>
+      <!-- Sat 16 -->
+      <div class="dc mrk">
+        <div class="dhead"><span class="dn">16</span><span class="dw">Sat</span></div>
+        <div class="dloc">Marrakesh</div>
+        <hr class="divider">
+        <div class="accom">Riad Bouchra</div>
+      </div>
+      <!-- Sun 17 -->
+      <div class="dc mrk">
+        <div class="dhead"><span class="dn">17</span><span class="dw">Sun</span></div>
+        <div class="dloc">Marrakesh</div>
+        <hr class="divider">
+        <div class="accom">Riad Bouchra</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 2 -->
+  <div class="week">
+    <div class="slrow">
+      <div style="grid-column:1/3"></div>
+      <div style="grid-column:3/8" class="sl sl-road">Road trip — Marrakesh → Meknes</div>
+    </div>
+    <div class="drow">
+      <!-- Mon 18 -->
+      <div class="dc mrk">
+        <div class="dhead"><span class="dn">18</span><span class="dw">Mon</span></div>
+        <div class="dloc">Marrakesh</div>
+        <hr class="divider">
+        <div class="accom">Riad Bouchra</div>
+      </div>
+      <!-- Tue 19 -->
+      <div class="dc mrk">
+        <div class="dhead"><span class="dn">19</span><span class="dw">Tue</span></div>
+        <div class="dloc">Marrakesh</div>
+        <hr class="divider">
+        <div class="accom">Riad Bouchra</div>
+        <div class="dline dim">Last night in Marrakesh</div>
+      </div>
+      <!-- Wed 20 -->
+      <div class="dc road">
+        <div class="dhead"><span class="dn">20</span><span class="dw">Wed</span></div>
+        <div class="dloc">Aït Benhaddou</div>
+        <hr class="divider">
+        <div class="accom">Paradise of Silence</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/M9HdGz7Ma1YqoCP46" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🚗 Pick up car at RAK 9:00 AM</div>
+        <div class="dline">🚗 Drive ~3.5h from Marrakesh</div>
+      </div>
+      <!-- Thu 21 -->
+      <div class="dc road">
+        <div class="dhead"><span class="dn">21</span><span class="dw">Thu</span></div>
+        <div class="dloc">Tinerhir</div>
+        <hr class="divider">
+        <div class="accom">Kasbah Petit Nomade</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/ZMZRzgu91vjhatJD7" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🚗 Drive ~2.5h from Aït Benhaddou</div>
+      </div>
+      <!-- Fri 22 -->
+      <div class="dc desert">
+        <div class="dhead"><span class="dn">22</span><span class="dw">Fri</span></div>
+        <div class="dloc">Merzouga</div>
+        <hr class="divider">
+        <div class="dline">🚗 Drive ~3h from Tinerhir</div>
+        <div class="accom">Tiziri Camp</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/uXpnZUAT2ZM1hi5J7" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🐪 Overnight camel excursion</div>
+      </div>
+      <!-- Sat 23 -->
+      <div class="dc road">
+        <div class="dhead"><span class="dn">23</span><span class="dw">Sat</span></div>
+        <div class="dloc">Azrou</div>
+        <hr class="divider">
+        <div class="accom">Airbnb Azrou</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/cHhqdnzqoXSycHQE9" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🚗 Drive ~6h from Merzouga</div>
+      </div>
+      <!-- Sun 24 -->
+      <div class="dc road">
+        <div class="dhead"><span class="dn">24</span><span class="dw">Sun</span></div>
+        <div class="dloc">Meknes</div>
+        <hr class="divider">
+        <div class="accom">Riad Le Petit Ksar</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/193h62osWPtfsGqW6" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🚗 Drive ~1.5h from Azrou</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 3 -->
+  <div class="week">
+    <div class="slrow">
+      <div style="grid-column:1/6" class="sl sl-fes">Fes — 5 nights</div>
+      <div style="grid-column:6/8"></div>
+    </div>
+    <div class="drow">
+      <!-- Mon 25 -->
+      <div class="dc fes">
+        <div class="dhead"><span class="dn">25</span><span class="dw">Mon</span></div>
+        <div class="dloc">Fes</div>
+        <hr class="divider">
+        <div class="accom">Airbnb Fes</div>
+        <div class="dline"><a href="https://maps.app.goo.gl/bQu9FxQJeEQ8pdsSA" target="_blank" class="maplink">📍 Google Maps</a></div>
+        <div class="dline">🚗 Drive ~1h from Meknes</div>
+        <div class="dline">🚗 Drop off car at FEZ by 9 PM</div>
+      </div>
+      <!-- Tue 26 -->
+      <div class="dc fes">
+        <div class="dhead"><span class="dn">26</span><span class="dw">Tue</span></div>
+        <div class="dloc">Fes</div>
+        <hr class="divider">
+        <div class="accom">Airbnb Fes</div>
+      </div>
+      <!-- Wed 27 -->
+      <div class="dc fes">
+        <div class="dhead"><span class="dn">27</span><span class="dw">Wed</span></div>
+        <div class="dloc">Fes</div>
+        <hr class="divider">
+        <div class="accom">Airbnb Fes</div>
+      </div>
+      <!-- Thu 28 -->
+      <div class="dc fes">
+        <div class="dhead"><span class="dn">28</span><span class="dw">Thu</span></div>
+        <div class="dloc">Fes</div>
+        <hr class="divider">
+        <div class="accom">Airbnb Fes</div>
+      </div>
+      <!-- Fri 29 -->
+      <div class="dc fes">
+        <div class="dhead"><span class="dn">29</span><span class="dw">Fri</span></div>
+        <div class="dloc">Fes</div>
+        <hr class="divider">
+        <div class="accom">Accommodation TBD</div>
+        <div class="dline">✈ Departure day</div>
+      </div>
+      <div class="dc off"></div><div class="dc off"></div>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <p class="info-title">Additional Details</p>
+    <div class="info-item"><span class="info-label">M+J Flight · May 15</span><span>EasyJet EJU7979 · Depart 13:25 · Arrive 16:20</span></div>
+    <div class="info-item"><span class="info-label">M+J Flight · May 29</span><span>Royal Air Maroc AT652 · Depart 15:45 · Arrive 19:30</span></div>
+    <div class="info-item"><span class="info-label">Rental Car</span><span>Avis confirmation: #14033722US3 · Expedia itinerary: 73441849500614</span></div>
+    <div class="info-item"><span class="info-label">Tiziri Camp · May 22</span><span>Hmad (Amed) / Lahcen · WhatsApp: +212 661 469 661 or +212 6 68 84 15 65</span></div>
+  </div>
+
+</div>
+</body>
+</html>
